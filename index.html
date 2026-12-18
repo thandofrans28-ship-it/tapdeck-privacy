@@ -67,13 +67,14 @@
 <main>
 
 <h1>Privacy Policy — Tapdeck</h1>
-<p class="updated">Last updated: 7 September 2026</p>
+<p class="updated">Last updated: 18 December 2026</p>
 
 <div class="lead">
   <p><strong>Tapdeck collects nothing.</strong> It has no accounts, no adverts,
   no analytics and no payments, and it does not request the Android internet
-  permission — so the app is technically incapable of sending your data
-  anywhere.</p>
+  permission, so it cannot send your data to any server. The only thing it
+  ever sends is game moves, phone to phone, when you choose to play a nearby
+  game with someone in the same room.</p>
 </div>
 
 <h2>What we collect</h2>
@@ -89,21 +90,40 @@ reporting.</p>
   <li>Which games you have marked as favourites</li>
   <li>Your settings, such as whether vibration is on</li>
 </ul>
-<p>This never leaves your phone. Uninstalling Tapdeck deletes all of it. You
-can also erase it at any time from inside the app: <strong>Settings → Clear all
-scores and saves</strong>.</p>
+<p>Tapdeck never sends this anywhere. Uninstalling Tapdeck deletes all of it.
+You can also erase it at any time from inside the app: <strong>Settings → Clear
+all scores and saves</strong>.</p>
+<p>If you have turned on Android's own backup, Android may include this
+progress in the backup it keeps in your Google account, so it can come back on a
+new phone. That is Android's feature, under your control in your phone's
+settings; Tapdeck does not see or receive the backup.</p>
 
 <h2>Permissions</h2>
-<p>Tapdeck requests <strong>no Android permissions at all</strong>. Its release
-manifest declares none — not internet, not storage, not location.</p>
+<p>Tapdeck never asks for the internet or storage permissions. It asks for
+permissions only when you start a <strong>nearby game</strong>, and only the
+ones Android needs to find a phone in the same room:</p>
+<ul>
+  <li><strong>Bluetooth</strong> and <strong>nearby Wi-Fi devices</strong> —
+  to find and connect to the other phone.</li>
+  <li><strong>Location</strong>, on Android 12 and older only — Android
+  requires it for Bluetooth and Wi-Fi scanning on those versions. Tapdeck
+  never reads your location.</li>
+</ul>
+<p>If you say no, every single-player and pass-and-play game still works.</p>
 
 <h2>Network access</h2>
-<p>The app makes no network requests. It works fully offline, on purpose, and
-has no code path that contacts a server.</p>
+<p>The app makes no internet requests and has no code path that contacts a
+server. In a nearby game, the phones talk directly over Bluetooth or Wi-Fi.
+They exchange only the game: the join code shown on the host's screen, moves,
+and what each player is allowed to see (in card and tile games, your own hand
+stays on your phone and the host's).</p>
 
 <h2>Third parties</h2>
-<p>None. Tapdeck contains no third-party analytics, advertising, social or
-tracking libraries.</p>
+<p>Tapdeck contains no third-party analytics, advertising, social or tracking
+libraries. Nearby games use <strong>Google Play services</strong> (Nearby
+Connections), which is already on your phone, to make the connection. Tapdeck
+sends it nothing about you. Google's handling of Play services is covered by
+Google's own privacy policy.</p>
 
 <h2>Children</h2>
 <p>Tapdeck is suitable for all ages. Because it collects no personal
@@ -112,7 +132,9 @@ advertising and no purchases.</p>
 
 <h2>Your rights</h2>
 <p>There is no personal data held about you to access, correct, export or
-delete — nothing is ever transmitted or stored off your device. The local data
+delete. Tapdeck stores nothing off your device (apart from any Android backup
+you have turned on yourself), and nothing but game moves in a nearby game you
+started is ever sent from it. The local data
 described above is entirely under your control and can be erased from within
 the app or by uninstalling it.</p>
 
